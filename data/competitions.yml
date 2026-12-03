@@ -588,3 +588,21 @@
       timezone: Asia/Shanghai # 所在时区
       date: 2025 年 11 月 12 日 - 2026 年 1 月 16 日 # 人类可读的日期范围
       place: 线上 # 地点
+- title: Speed Demon II: Golden Gate Grand Prix
+  description: 线上性能优化黑客松：用 Lua、Perl、Tcl 等 26 种语言（无 JIT、无原生编译器）优化四个赛道，48 小时实时 3D 赛车直播，免费参加，奖金 2000 美元。
+  category: competition
+  tags:
+    - Hackathon
+    - 性能优化
+  events:
+    - year: 2027
+      id: speed-demon-ii-2027
+      link: https://speeddemon.dev/2027/?utm_source=oseddl
+      timeline:
+        - deadline: '2027-01-30T15:00:00'
+          comment: '报名截止'
+        - deadline: '2027-02-01T15:00:00'
+          comment: '比赛结束'
+      timezone: Etc/UTC
+      date: 2027 年 1 月 29 日 - 2 月 1 日
+      place: 线上
